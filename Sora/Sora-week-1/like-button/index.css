@@ -1,0 +1,39 @@
+body {
+  font-family: sans-serif;
+}
+
+.like-button {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  padding-inline: 12px;
+  padding-block: 8px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.like-button-default {
+  border: 2px solid #888;
+  color: #888;
+  background-color: transparent;
+}
+
+.like-button-liked {
+  border: 2px solid #f00;
+  color: #fff;
+  background-color: #f00;
+}
+
+.like-button-default:hover,
+.like-button-liked:hover {
+  border: 2px solid #f00;
+  color: #f00;
+  background-color: transparent;
+}
+
+p {
+  color: #f00;
+  font-size: smaller;
+}
+
