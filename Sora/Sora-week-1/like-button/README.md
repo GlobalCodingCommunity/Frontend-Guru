@@ -1,16 +1,21 @@
-# React + Vite
+# GFE75 - #57: Like Button
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Challenge Link
+- Original Challenge: https://www.greatfrontend.com/interviews/study/gfe75/questions/user-interface/like-button
 
-Currently, two official plugins are available:
+## My Approach
+1. Defined the required state with useState.
+2. Planned the component structure and basic styles first.
+3. Connected state updates to the fetch flow and UI behavior.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## What I Struggled With
+1. I forgot the exact fetch syntax and had to look it up.
+2. I missed a required error message UI state, so I had to add it near the end.
 
-## React Compiler
+## What I Learned
+1. I refreshed the fetch request and response pattern.
+2. Error handling should be planned early instead of added at the last minute.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Next Time
+1. Read the requirements carefully before coding.
+2. Plan error handling for users from the beginning.
